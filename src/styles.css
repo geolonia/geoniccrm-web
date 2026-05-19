@@ -1,0 +1,84 @@
+:root {
+  --bg: #f7f7f5;
+  --fg: #2a2a2a;
+  --muted: #6e6e6e;
+  --border: #e3e3df;
+  --primary: #d95b3a;
+  --primary-hover: #b94a2e;
+  --success: #2a7a4a;
+  --danger: #c84a3a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  line-height: 1.6;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2rem 2.25rem;
+  max-width: 520px;
+  width: 100%;
+}
+
+.card h1 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.card p { margin: 0.75rem 0; }
+.card .muted { color: var(--muted); font-size: 0.9rem; }
+
+.recipient {
+  background: #f3f1ed;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+}
+.recipient strong { display: block; margin-bottom: 0.25rem; }
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+button {
+  font: inherit;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+}
+button:hover { background: #f6f4f0; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+button.primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+button.primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+
+.success { color: var(--success); }
+.danger { color: var(--danger); }
