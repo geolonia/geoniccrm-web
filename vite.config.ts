@@ -1,9 +1,9 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  // GitHub Pages の <repo> 直下でホストする想定 (リポジトリ名がパスになる)。
-  // 独自ドメインを当てる場合は base: '/' に変更。
-  base: process.env.VITE_BASE_PATH ?? "/geonicdb-crm/",
+  // GitHub Pages (geolonia/geoniccrm-web): https://geolonia.github.io/geoniccrm-web/
+  // 独自ドメイン (例: unsubscribe.geolonia.com) を CNAME で当てる場合は base: '/' に変更。
+  base: process.env.VITE_BASE_PATH ?? "/geoniccrm-web/",
   build: {
     outDir: "dist",
     sourcemap: false,
