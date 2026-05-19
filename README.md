@@ -1,6 +1,8 @@
-# geoniccrm-web — 配信停止 Web
+# GeonicCRM Web (geoniccrm-web) — 配信停止 Web
 
-Geolonia 月次便りの配信停止専用の静的 Web アプリ。メール本文末の URL からアクセスされ、ブラウザから直接 GeonicDB を操作して `Contact.optOut = true` に更新する。
+**GeonicCRM** (Geolonia のダイレクトマーケティング・メールシステム) の配信停止 Web。Geolonia 月次便りの本文末 URL からアクセスされ、ブラウザから直接 GeonicDB を操作して `Contact.optOut = true` に更新する。
+
+メール配信側 CLI (`geoniccrm-cli`) は GeonicCRM 本体モノレポ `geolonia/geonicdb-crm` 配下にあり、トークン発行と本文末への配信停止 URL 挿入を担当する。
 
 - **Frontend**: vite + TypeScript + `@geolonia/geonicdb-sdk` (現状は fetch ベース)
 - **Backend**: 不要 (ブラウザから GeonicDB に直接 PATCH)
